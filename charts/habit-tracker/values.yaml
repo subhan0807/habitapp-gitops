@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: subhan0807/habit-tracker
-  tag: "5065f92"
+  tag: "76beb8c"
   pullPolicy: IfNotPresent
 
 service:
